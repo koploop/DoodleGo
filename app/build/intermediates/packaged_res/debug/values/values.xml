@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue_light">#3845D6FF</color>
+    <color name="accent_pink">#FF5A7A</color>
+    <color name="bg_end">#EEF6FF</color>
+    <color name="bg_start">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="panel_bg">#CCFFFFFF</color>
+    <color name="panel_border">#1F0F172A</color>
+    <color name="primary_text">#0F172A</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="action_confirm">确定</string>
+    <string name="action_exit">退出</string>
+    <string name="action_settings">设置</string>
+    <string name="app_name">DoodleGo</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_simple">简单</string>
+    <string name="material_house">小房子</string>
+    <string name="material_label">素材</string>
+    <string name="tool_color">颜色</string>
+    <string name="tool_eraser">橡皮擦</string>
+    <string name="tool_quick_select">快捷选择</string>
+    <style name="Theme.DoodleGo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary_text</item>
+        <item name="colorPrimaryVariant">@color/primary_text</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/accent_pink</item>
+        <item name="colorSecondaryVariant">@color/accent_pink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

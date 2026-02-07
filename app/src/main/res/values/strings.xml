@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">DoodleGo</string>
+    <string name="material_label">素材</string>
+    <string name="material_house">小房子</string>
+    <string name="difficulty_simple">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_exit">退出</string>
+    <string name="action_settings">设置</string>
+    <string name="tool_color">颜色</string>
+    <string name="tool_eraser">橡皮擦</string>
+    <string name="tool_quick_select">快捷选择</string>
+</resources>

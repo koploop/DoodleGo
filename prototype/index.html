@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>简笔画评分App 原型（4K 横屏）</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="viewport">
+      <div id="frame" aria-label="简笔画评分App 原型">
+        <main id="stage" aria-label="画板区">
+          <div id="canvasPanel" aria-label="画板容器">
+            <canvas id="gridCanvas" aria-hidden="true"></canvas>
+            <canvas id="drawCanvas" aria-label="绘制画板"></canvas>
+            <div id="statusToast" role="status" aria-live="polite" class="hidden">正在评分…</div>
+
+            <div id="materialCard" role="button" tabindex="0" aria-label="当前简笔画素材">
+              <div id="materialTitleRow">
+                <div id="materialTitle">素材</div>
+                <div id="materialNav" aria-label="素材切换">
+                  <button id="prevMaterial" class="miniButton" type="button" aria-label="上一张">‹</button>
+                  <button id="nextMaterial" class="miniButton" type="button" aria-label="下一张">›</button>
+                </div>
+              </div>
+              <div id="materialImageWrap">
+                <img id="materialImage" alt="当前素材" />
+              </div>
+              <div id="materialMeta">
+                <div id="materialName">小房子</div>
+                <div id="materialDifficultyTag">简单</div>
+              </div>
+            </div>
+          </div>
+          <button id="confirmFab" type="button" aria-label="确定并评分">确定</button>
+          <div id="bottomLeftButtons" aria-label="退出与设置">
+            <button id="exitBtn" class="smallButton" type="button">退出</button>
+            <button id="settingsBtn" class="smallButton" type="button">设置</button>
+          </div>
+          <div id="toolbar" aria-label="工具栏">
+            <div class="toolGroup" aria-label="画笔颜色">
+              <button id="colorBtn" class="toolButton" type="button">颜色</button>
+              <div id="colorPopover" class="popover hidden">
+                <div id="colorSwatches" aria-label="颜色选择"></div>
+              </div>
+            </div>
+            <div class="toolGroup" aria-label="橡皮擦">
+              <button id="eraserBtn" class="toolButton" type="button">橡皮擦</button>
+              <div id="eraserPopover" class="popover hidden">
+                <div class="popoverTitle">擦除大小</div>
+                <div id="eraserSizes" class="segmented" role="tablist" aria-label="橡皮擦大小">
+                  <button data-size="18" class="segItem" type="button">小</button>
+                  <button data-size="32" class="segItem isActive" type="button">中</button>
+                  <button data-size="52" class="segItem" type="button">大</button>
+                </div>
+                <button id="clearBtn" class="dangerButton" type="button">清空画板</button>
+              </div>
+            </div>
+            <div class="toolGroup" aria-label="难度切换">
+              <div id="difficultySeg" class="segmented" role="tablist" aria-label="难度">
+                <button data-level="easy" class="segItem isActive" type="button">简单</button>
+                <button data-level="normal" class="segItem" type="button">中等</button>
+                <button data-level="hard" class="segItem" type="button">困难</button>
+              </div>
+            </div>
+          </div>
+        </main>
+        <div id="overlayRoot" aria-label="覆盖层">
+          <canvas id="confettiCanvas" aria-hidden="true" class="hidden"></canvas>
+          <div id="cryLayer" class="hidden" aria-hidden="true">
+            <div id="cryFace" aria-hidden="true">
+              <div class="eye"></div>
+              <div class="eye"></div>
+              <div class="mouth"></div>
+              <div class="tear tearLeft"></div>
+              <div class="tear tearRight"></div>
+            </div>
+          </div>
+          <div id="scoreOverlay" role="dialog" aria-modal="true" class="hidden">
+            <div id="scoreOverlayPanel">
+              <div id="scoreOverlayIconWrap" aria-hidden="true">
+                <svg id="scoreIconConfetti" viewBox="0 0 64 64" aria-hidden="true">
+                  <path
+                    d="M10 46 L18 38 L26 54 Z M38 10 L42 22 L54 18 L46 30 L58 36 L44 36 L40 48 L36 36 L22 36 L34 30 L26 18 L38 22 Z"
+                    fill="currentColor"
+                  />
+                  <circle cx="16" cy="18" r="4" fill="currentColor" opacity="0.85" />
+                  <circle cx="52" cy="48" r="5" fill="currentColor" opacity="0.85" />
+                </svg>
+                <svg id="scoreIconCry" viewBox="0 0 64 64" aria-hidden="true" class="hidden">
+                  <path
+                    d="M32 8 C18 8 8 18 8 32 C8 46 18 56 32 56 C46 56 56 46 56 32 C56 18 46 8 32 8 Z"
+                    fill="currentColor"
+                    opacity="0.22"
+                  />
+                  <path d="M22 28 C22 25 24 23 27 23 C30 23 32 25 32 28" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" />
+                  <path d="M32 28 C32 25 34 23 37 23 C40 23 42 25 42 28" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" />
+                  <path d="M24 44 C28 40 36 40 40 44" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" />
+                  <path d="M22 34 C20 38 20 42 22 46" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.65" />
+                  <path d="M42 34 C44 38 44 42 42 46" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.65" />
+                </svg>
+              </div>
+              <div id="scoreOverlayScore">86</div>
+              <div id="scoreOverlayText">太像了！</div>
+              <button id="closeScoreOverlay" class="primaryButton" type="button">关闭</button>
+            </div>
+          </div>
+          <div id="modalBackdrop" class="hidden"></div>
+          <div id="exitModal" class="modal hidden" role="dialog" aria-modal="true">
+            <div class="modalTitle">是否退出练习？</div>
+            <div class="modalActions">
+              <button id="cancelExit" class="secondaryButton" type="button">取消</button>
+              <button id="confirmExit" class="dangerButton" type="button">退出</button>
+            </div>
+          </div>
+          <div id="settingsDrawer" role="dialog" aria-modal="true" class="hidden">
+            <div id="settingsHeader">
+              <div id="settingsTitle">设置</div>
+              <button id="closeSettings" class="iconButton" type="button" aria-label="关闭设置">×</button>
+            </div>
+            <div id="settingsContent">
+              <label class="toggleRow">
+                <span>音效</span>
+                <input id="soundToggle" type="checkbox" checked />
+              </label>
+              <label class="toggleRow">
+                <span>震动</span>
+                <input id="hapticToggle" type="checkbox" />
+              </label>
+              <label class="toggleRow">
+                <span>辅助网格</span>
+                <input id="gridToggle" type="checkbox" />
+              </label>
+              <button id="drawerClearBtn" class="dangerButton" type="button">清空画板</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

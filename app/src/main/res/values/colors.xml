@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_start">#FFFFFF</color>
+    <color name="bg_end">#EEF6FF</color>
+    <color name="primary_text">#0F172A</color>
+    <color name="panel_bg">#CCFFFFFF</color>
+    <color name="panel_border">#1F0F172A</color>
+    <color name="accent_pink">#FF5A7A</color>
+    <color name="accent_blue_light">#3845D6FF</color>
+</resources>

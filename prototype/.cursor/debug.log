@@ -1,0 +1,9 @@
+{"location":"app.js:init","message":"closeScoreOverlay at init","data":{"isNull":false,"id":"closeScoreOverlay"},"timestamp":1770455291934,"hypothesisId":"H1"}
+{"location":"app.js:hideScoreOverlay","message":"hideScoreOverlay called","data":{"beforeHidden":true},"timestamp":1770455298450,"hypothesisId":"H2,H4"}
+{"location":"app.js:hideScoreOverlay","message":"after set hidden","data":{"hidden":true,"hasAttr":true,"computedDisplay":"none"},"timestamp":1770455298450,"hypothesisId":"H3"}
+{"location":"app.js:init","message":"closeScoreOverlay at init","data":{"isNull":false,"id":"closeScoreOverlay"},"timestamp":1770455313494,"hypothesisId":"H1"}
+{"location":"app.js:hideScoreOverlay","message":"hideScoreOverlay called","data":{"beforeHidden":true},"timestamp":1770455319768,"hypothesisId":"H2,H4"}
+{"location":"app.js:hideScoreOverlay","message":"after set hidden","data":{"hidden":true,"hasAttr":true,"computedDisplay":"none"},"timestamp":1770455319768,"hypothesisId":"H3"}
+{"location":"app.js:init","message":"closeScoreOverlay at init","data":{"isNull":false,"id":"closeScoreOverlay"},"timestamp":1770455365650,"hypothesisId":"H1"}
+{"location":"app.js:hideScoreOverlay","message":"hideScoreOverlay called","data":{"beforeHidden":true},"timestamp":1770455375883,"hypothesisId":"H2,H4"}
+{"location":"app.js:hideScoreOverlay","message":"after set hidden","data":{"hidden":true,"hasAttr":true,"computedDisplay":"none"},"timestamp":1770455375883,"hypothesisId":"H3"}

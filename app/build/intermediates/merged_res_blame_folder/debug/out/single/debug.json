@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_panel_rounded.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_panel_rounded.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_circle_white.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_circle_white.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_pill_blue_selector.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_pill_blue_selector.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_pill_pink_selector.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_pill_pink_selector.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_pill_pink.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_pill_pink.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_ic_house.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/ic_house.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_tag_blue.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_tag_blue.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/layout_view_drawing_toolbar.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/layout/view_drawing_toolbar.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_pill_blue.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_pill_blue.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_button_pink.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_button_pink.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/xml_backup_rules.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.doodlego.app-merged_res-37:/drawable_bg_gradient.xml.flat",
+        "source": "com.example.doodlego.app-main-39:/drawable/bg_gradient.xml"
+    }
+]
