@@ -151,10 +151,12 @@
         android:layout_marginStart="32dp"
         android:layout_marginBottom="32dp"
         android:orientation="horizontal"
+        android:elevation="8dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
         <TextView
+            android:id="@+id/btnExit"
             android:layout_width="wrap_content"
             android:layout_height="32dp"
             android:gravity="center"
@@ -163,9 +165,12 @@
             android:textColor="@color/primary_text"
             android:paddingHorizontal="24dp"
             android:textSize="14sp"
-            android:layout_marginEnd="16dp"/>
+            android:layout_marginEnd="16dp"
+            android:clickable="true"
+            android:focusable="true"/>
 
         <TextView
+            android:id="@+id/btnSettings"
             android:layout_width="wrap_content"
             android:layout_height="32dp"
             android:gravity="center"
@@ -173,7 +178,9 @@
             android:background="@drawable/bg_panel_rounded"
             android:textColor="@color/primary_text"
             android:paddingHorizontal="24dp"
-            android:textSize="14sp"/>
+            android:textSize="14sp"
+            android:clickable="true"
+            android:focusable="true"/>
     </LinearLayout>
 
     <!-- Toolbar (Bottom Center) -->
@@ -188,5 +195,23 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Color Picker Container (Hidden by default) -->
+    <FrameLayout
+        android:id="@+id/colorPickerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone"
+        android:elevation="10dp">
+
+        <com.example.doodlego.ColorWheelView
+            android:id="@+id/colorWheelView"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_circle_white"
+            android:elevation="12dp"/>
+    </FrameLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

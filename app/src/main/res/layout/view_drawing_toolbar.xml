@@ -14,12 +14,12 @@
         <!-- Hidden for now as per previous layout -->
     </LinearLayout>
 
-    <!-- Color Tool -->
+    <!-- Brush Tool -->
     <TextView
-        android:id="@+id/btnToolColor"
+        android:id="@+id/btnToolBrush"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/tool_color"
+        android:text="@string/tool_brush"
         android:paddingHorizontal="24dp"
         android:paddingVertical="8dp"
         android:background="@drawable/bg_pill_blue"
@@ -39,46 +39,24 @@
         android:textSize="14sp"
         android:textStyle="bold"/>
 
-    <View
-        android:layout_width="1dp"
-        android:layout_height="24dp"
-        android:background="#1F0F172A"
-        android:layout_marginHorizontal="8dp"
-        android:layout_gravity="center_vertical"/>
+    <Space
+        android:layout_width="16dp"
+        android:layout_height="wrap_content"/>
 
-    <!-- Difficulty Group -->
+    <!-- Clear Tool -->
     <TextView
-        android:id="@+id/btnDifficultySimple"
+        android:id="@+id/btnClear"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/difficulty_simple"
+        android:text="@string/action_clear"
         android:paddingHorizontal="16dp"
         android:paddingVertical="8dp"
-        android:background="@drawable/bg_pill_pink"
-        android:textColor="@color/primary_text"
+        android:background="@drawable/bg_panel_rounded"
+        android:textColor="#FF5252"
         android:textSize="14sp"
-        android:textStyle="bold"/>
+        android:textStyle="bold"
+        android:clickable="true"
+        android:focusable="true"/>
 
-    <TextView
-        android:id="@+id/btnDifficultyMedium"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/difficulty_medium"
-        android:paddingHorizontal="16dp"
-        android:paddingVertical="8dp"
-        android:textColor="@color/primary_text"
-        android:textSize="14sp"
-        android:textStyle="bold"/>
-
-    <TextView
-        android:id="@+id/btnDifficultyHard"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/difficulty_hard"
-        android:paddingHorizontal="16dp"
-        android:paddingVertical="8dp"
-        android:textColor="@color/primary_text"
-        android:textSize="14sp"
-        android:textStyle="bold"/>
 
 </merge>
